@@ -1,0 +1,134 @@
+[
+  {
+    "id": "kc001",
+    "name": "Classic Rida - Pearl White",
+    "tags": ["ridas", "daily rida"],
+    "price": 2499,
+    "currency": "INR",
+    "stock": 12,
+    "image": "/images/rida1.png", 
+    "shortDescription": "Comfortable daily rida in breathable fabric.",
+    "longDescription": "Our Classic Rida in Pearl White is the epitome of elegance and comfort. Made from high-quality, breathable cotton, it's perfect for daily wear. The subtle design allows for versatility, making it a staple in any wardrobe."
+  },
+  {
+    "id": "kc002",
+    "name": "Bridal Rida - Ivory Embroidery",
+    "tags": ["bridal ridas", "exclusive ridas"],
+    "price": 14999,
+    "currency": "INR",
+    "stock": 3,
+    "image": "/images/rida2.png", 
+    "shortDescription": "Hand-embroidered bridal rida with intricate detailing.",
+    "longDescription": "Make your special day unforgettable with our hand-embroidered Bridal Rida. Featuring intricate lacework and delicate pearl embellishments on rich ivory fabric, this exclusive piece is a true work of art."
+  },
+  {
+    "id": "kc003",
+    "name": "Oud Bukhoor Incense",
+    "tags": ["bukhoor", "gifts"],
+    "price": 899,
+    "currency": "INR",
+    "stock": 25,
+    "image": "/images/rida3.png", 
+    "shortDescription": "Aromatic Arabian incense for a fragrant home.",
+    "longDescription": "Infuse your home with the rich, luxurious scent of our Oud Bukhoor. Sourced from the finest agarwood, these incense chips create a warm, inviting atmosphere, perfect for relaxation or entertaining guests."
+  },
+  {
+    "id": "kc004",
+    "name": "Festival Rida - Crimson Gold",
+    "tags": ["festival ridas", "ridas", "exclusive ridas"],
+    "price": 5999,
+    "currency": "INR",
+    "stock": 8,
+    "image": "/images/rida4.png", 
+    "shortDescription": "Vibrant and festive rida for special occasions.",
+    "longDescription": "Celebrate in style with our Crimson Gold Festival Rida. The bold color is complemented by shimmering gold threadwork, creating a look that is both traditional and glamorous. A perfect choice for any festive gathering."
+  },
+  {
+    "id": "kc005",
+    "name": "Silk Night Suit",
+    "tags": ["night suits", "ladies wear"],
+    "price": 3200,
+    "currency": "INR",
+    "stock": 15,
+    "image": "/images/rida5.png", 
+    "shortDescription": "Luxurious and comfortable silk night suit.",
+    "longDescription": "Experience ultimate comfort with our luxurious silk night suit. The soft, smooth fabric feels gentle against the skin, ensuring a peaceful night's sleep. The elegant design makes it a stylish choice for lounging."
+  },
+  {
+    "id": "kc006",
+    "name": "Embroidered Kurti Set",
+    "tags": ["ladies wear"],
+    "price": 4500,
+    "currency": "INR",
+    "stock": 10,
+    "image": "/images/rida6.png", 
+    "shortDescription": "Elegant two-piece kurti set for casual wear.",
+    "longDescription": "This elegant two-piece kurti set is perfect for both casual outings and semi-formal events. Made from soft rayon, it features delicate floral embroidery on the neckline and sleeves, paired with comfortable palazzo pants."
+  },
+  {
+    "id": "kc007",
+    "name": "Handmade Gift Hamper",
+    "tags": ["gifts", "bukhoor"],
+    "price": 2999,
+    "currency": "INR",
+    "stock": 5,
+    "image": "/images/rida7.png", 
+    "shortDescription": "Curated gift hamper with bukhoor and accessories.",
+    "longDescription": "The perfect present for any occasion. Our curated gift hamper includes a selection of our finest bukhoor, an elegant incense burner, and other delightful surprises, all beautifully packaged."
+  },
+  {
+    "id": "kc008",
+    "name": "Velvet Masallah",
+    "tags": ["masallah", "gifts"],
+    "price": 1599,
+    "currency": "INR",
+    "stock": 18,
+    "image": "/images/rida8.png", 
+    "shortDescription": "Plush velvet prayer mat with elegant design.",
+    "longDescription": "Enhance your spiritual practice with our plush velvet Masallah. The soft texture provides comfort, while the intricate, non-distracting design adds a touch of serenity. A thoughtful and beautiful gift."
+  },
+  {
+    "id": "kc009",
+    "name": "Hand-stitched Sujni",
+    "tags": ["sujni"],
+    "price": 3800,
+    "currency": "INR",
+    "stock": 7,
+    "image": "/images/rida9.png", 
+    "shortDescription": "Traditional hand-stitched decorative cover.",
+    "longDescription": "A beautiful piece of traditional craftsmanship, this hand-stitched Sujni can be used as a bedspread, a throw, or a decorative wall hanging. Each piece tells a story through its unique patterns."
+  },
+  {
+    "id": "kc010",
+    "name": "Everyday Ohbat Rida",
+    "tags": ["ohbat rida", "daily rida", "ridas"],
+    "price": 2899,
+    "currency": "INR",
+    "stock": 11,
+    "image": "/images/rida10.png", 
+    "shortDescription": "Simple and elegant ohbat rida for daily use.",
+    "longDescription": "Our Everyday Ohbat Rida combines traditional style with modern simplicity. Crafted for comfort and durability, it is the perfect choice for your daily prayers and activities, offering modest and graceful coverage."
+  },
+  {
+    "id": "kc011",
+    "name": "Pastel Pink Rida",
+    "tags": ["ridas", "daily rida", "festival ridas"],
+    "price": 3500,
+    "currency": "INR",
+    "stock": 14,
+    "image": "/images/rida11.png", 
+    "shortDescription": "A beautiful rida in a soft pastel pink hue.",
+    "longDescription": "Soft, feminine, and stylish. This rida in a beautiful pastel pink is adorned with subtle lace details, making it suitable for both daily wear and special daytime events. Made from a lightweight and airy fabric for all-day comfort."
+  },
+  {
+    "id": "kc012",
+    "name": "Midnight Blue Night Suit",
+    "tags": ["night suits", "ladies wear"],
+    "price": 3100,
+    "currency": "INR",
+    "stock": 9,
+    "image": "/images/rida12.png", 
+    "shortDescription": "Comfortable cotton night suit in a deep blue.",
+    "longDescription": "Drift into a peaceful slumber in our Midnight Blue Night Suit. Made from 100% breathable cotton, this set is designed for maximum comfort. The classic button-down top and elasticated pants offer a relaxed fit."
+  }
+]
